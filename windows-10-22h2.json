@@ -1,6 +1,6 @@
 {
     "Metadata":  {
-                     "OSDVersion":  "2026.11.10.1"
+                     "OSDVersion":  "2026.12.8.1"
                  },
     "Updates":  [
                     {
@@ -52,40 +52,40 @@
                         "AdditionalHash":  "220 35 11 89 28 171 33 3 222 83 127 228 102 21 73 136 154 176 21 126 101 163 156 81 251 227 33 137 155 232 171 104"
                     },
                     {
-                        "Id":  "fdfe53df-d0ba-4a0f-af6c-85f4d40476fd",
-                        "Title":  "2026-10 Cumulative Update for .NET Framework 3.5, 4.8 and 4.8.1 for Windows 10 Version 22H2 for x64 (KB5128925)",
-                        "LegacyName":  "KB5128925-DotNetCumulative-22H2-Client-x64-Retail",
-                        "KBNumber":  "5128925",
-                        "CreationDate":  "2026-10-13T18:30:00Z",
+                        "Id":  "7894bf75-11b7-4346-870f-78b845459232",
+                        "Title":  "2026-12 Cumulative Update for .NET Framework 3.5, 4.8 and 4.8.1 for Windows 10 Version 22H2 for x64 (KB5139773)",
+                        "LegacyName":  "KB5139773-DotNetCumulative-22H2-Client-x64-Retail",
+                        "KBNumber":  "5139773",
+                        "CreationDate":  "2026-12-08T18:00:00Z",
                         "UpdateArch":  "x64",
                         "UpdateGroup":  "DotNetCU",
-                        "FileKBNumber":  "5127689",
-                        "FileUri":  "http://download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127689-x64-ndp481_b561554e49ff7bd9af473016a06dff6fe34b23ce.cab",
-                        "AdditionalHash":  "189 101 194 239 221 189 204 123 145 184 127 82 183 133 123 186 74 109 77 202 249 245 170 24 26 96 78 240 64 149 128 65"
+                        "FileKBNumber":  "5137288",
+                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137288-x64-ndp48_e3e6c75372e5128eb01402dfc03430e3418cd844.cab",
+                        "AdditionalHash":  "71 200 194 77 161 225 0 38 45 235 254 86 6 226 53 174 6 23 25 136 206 95 242 162 235 177 173 31 72 92 4 251"
                     },
                     {
-                        "Id":  "fdfe53df-d0ba-4a0f-af6c-85f4d40476fd",
-                        "Title":  "2026-10 Cumulative Update for .NET Framework 3.5, 4.8 and 4.8.1 for Windows 10 Version 22H2 for x64 (KB5128925)",
-                        "LegacyName":  "KB5128925-DotNetCumulative-22H2-Client-x64-Retail",
-                        "KBNumber":  "5128925",
-                        "CreationDate":  "2026-10-13T18:30:00Z",
+                        "Id":  "7894bf75-11b7-4346-870f-78b845459232",
+                        "Title":  "2026-12 Cumulative Update for .NET Framework 3.5, 4.8 and 4.8.1 for Windows 10 Version 22H2 for x64 (KB5139773)",
+                        "LegacyName":  "KB5139773-DotNetCumulative-22H2-Client-x64-Retail",
+                        "KBNumber":  "5139773",
+                        "CreationDate":  "2026-12-08T18:00:00Z",
                         "UpdateArch":  "x64",
                         "UpdateGroup":  "DotNetCU",
-                        "FileKBNumber":  "5127683",
-                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/10/windows10.0-kb5127683-x64-ndp48_ce021c70291817a550624ddce06517cd7601fd76.cab",
-                        "AdditionalHash":  "121 24 54 93 8 37 15 107 235 11 200 149 140 236 230 24 70 226 246 22 101 159 102 172 109 71 221 250 238 78 13 254"
+                        "FileKBNumber":  "5137285",
+                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137285-x64-ndp481_739e839561f5df86517f9e728bb56b2f74957299.cab",
+                        "AdditionalHash":  "157 71 238 237 91 209 65 111 31 5 51 105 231 158 189 66 34 108 175 59 156 31 33 14 31 110 174 33 122 115 78 156"
                     },
                     {
-                        "Id":  "4d46dfc1-07af-48cc-bb11-69c24b6b2415",
-                        "Title":  "2026-11 Cumulative Update for Windows 10 Version 22H2 for x64-based Systems (KB5131096)",
-                        "LegacyName":  "KB5131096-UnifiedCumulative-22H2-Client-x64-Retail",
-                        "KBNumber":  "5131096",
-                        "CreationDate":  "2026-11-10T18:00:00Z",
+                        "Id":  "844b0ca1-ace9-4519-bf0f-5174bd13c5bf",
+                        "Title":  "2026-12 Cumulative Update for Windows 10 Version 22H2 for x64-based Systems (KB5134642)",
+                        "LegacyName":  "KB5134642-UnifiedCumulative-22H2-Client-x64-Retail",
+                        "KBNumber":  "5134642",
+                        "CreationDate":  "2026-12-08T18:00:00Z",
                         "UpdateArch":  "x64",
                         "UpdateGroup":  "LCU",
-                        "FileKBNumber":  "5131096",
-                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/11/windows10.0-kb5131096-x64_27ff32463ac519477c3a6a4f0fa8daca1cc7d599.cab",
-                        "AdditionalHash":  "252 110 66 217 216 151 12 66 137 154 220 16 103 45 50 25 102 235 108 137 192 156 51 203 236 112 27 145 64 155 244 133"
+                        "FileKBNumber":  "5134642",
+                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5134642-x64_6f1a7543aae7a03793995ce6a54976f1f0d8b33c.cab",
+                        "AdditionalHash":  "138 189 247 152 136 253 26 4 222 105 102 218 32 141 37 167 181 179 53 148 98 5 43 146 252 153 253 7 24 181 64 28"
                     }
                 ]
 }
