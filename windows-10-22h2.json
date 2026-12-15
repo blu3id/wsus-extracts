@@ -1,6 +1,6 @@
 {
     "Metadata":  {
-                     "OSDVersion":  "2026.12.8.1"
+                     "OSDVersion":  "2026.12.15.1"
                  },
     "Updates":  [
                     {
@@ -76,16 +76,16 @@
                         "AdditionalHash":  "157 71 238 237 91 209 65 111 31 5 51 105 231 158 189 66 34 108 175 59 156 31 33 14 31 110 174 33 122 115 78 156"
                     },
                     {
-                        "Id":  "844b0ca1-ace9-4519-bf0f-5174bd13c5bf",
-                        "Title":  "2026-12 Cumulative Update for Windows 10 Version 22H2 for x64-based Systems (KB5134642)",
-                        "LegacyName":  "KB5134642-UnifiedCumulative-22H2-Client-x64-Retail",
-                        "KBNumber":  "5134642",
-                        "CreationDate":  "2026-12-08T18:00:00Z",
+                        "Id":  "de28e479-3857-4d92-9d23-b18b19bc5636",
+                        "Title":  "2026-12 Cumulative Update for Windows 10 Version 22H2 for x64-based Systems (KB5143583)",
+                        "LegacyName":  "KB5143583-UnifiedCumulative-22H2-Client-x64-Retail",
+                        "KBNumber":  "5143583",
+                        "CreationDate":  "2026-12-10T18:00:00Z",
                         "UpdateArch":  "x64",
                         "UpdateGroup":  "LCU",
-                        "FileKBNumber":  "5134642",
-                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5134642-x64_6f1a7543aae7a03793995ce6a54976f1f0d8b33c.cab",
-                        "AdditionalHash":  "138 189 247 152 136 253 26 4 222 105 102 218 32 141 37 167 181 179 53 148 98 5 43 146 252 153 253 7 24 181 64 28"
+                        "FileKBNumber":  "5143583",
+                        "FileUri":  "http://download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5143583-x64_ea3aec58d0c41914a3830b7a40625e53d67fa204.cab",
+                        "AdditionalHash":  "100 17 181 122 45 57 213 166 91 188 37 152 105 43 205 121 155 7 109 144 200 139 188 83 111 105 230 1 70 222 152 242"
                     }
                 ]
 }
